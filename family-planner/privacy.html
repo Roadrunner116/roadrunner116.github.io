@@ -11,17 +11,24 @@
 </head>
 <body>
   <h1>FamilyPlanner – Privacy policy</h1>
-  <p>Last updated: 2026-11-19</p>
+  <p>Last updated: 2026-12-22</p>
   <h2>Who operates FamilyPlanner</h2>
   <p>FamilyPlanner is a private, non-commercial application operated by one household for its own members. It is not offered to anyone else.</p>
   <h2>Which Google data is accessed</h2>
-  <p>With the consent of the signed-in user, FamilyPlanner reads calendar events from Google Calendar using the read-only scope <code>https://www.googleapis.com/auth/calendar.readonly</code>. No other Google data is accessed.</p>
+  <p>With the consent of the signed-in user, FamilyPlanner accesses:</p>
+  <ul>
+    <li><strong>Google Calendar, read only</strong> (scope <code>https://www.googleapis.com/auth/calendar.readonly</code>): title, start, end, status and visibility of the events in the calendars selected by the household, from 7 days back to 28 days ahead. Places, descriptions and guests are not requested.</li>
+    <li><strong>One Google Sheet with the household's meal plan, read and write</strong> (scope <code>https://www.googleapis.com/auth/drive.file</code>): date, meal, dish and portions. The signed-in user chooses this file once in Google's file picker; FamilyPlanner has no access to files that were not chosen this way.</li>
+  </ul>
+  <p>No other Google data is accessed.</p>
   <h2>How the data is used</h2>
-  <p>Calendar events are used only to show upcoming appointments on the household's wall display and in the household's own browser views. Events marked private are shown only as "busy"; their details are not stored.</p>
+  <p>Calendar events are used only to show appointments on the household's wall display and in the household's own browser views. FamilyPlanner does not create, change or delete events. Events marked private are shown only as "busy"; their titles are not stored.</p>
+  <p>The meal plan is used only to show the planned meals. When a member of the household plans a dish in FamilyPlanner, a row is added to the sheet; when a dish is removed, the dish and portions of its row are cleared.</p>
   <h2>Where the data is stored</h2>
-  <p>Calendar data is stored only on hardware in the household or on servers within the European Union. It is not sold, shared with third parties, used for advertising, or used to train machine learning models.</p>
+  <p>Calendar and meal plan data read from Google is stored only on hardware in the household or on servers within the European Union. It is not sold, shared with third parties, used for advertising, or used to train machine learning models.</p>
   <h2>Retention and deletion</h2>
-  <p>Cached calendar data is replaced on every synchronisation. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>; the cached data is then deleted from the planner.</p>
+  <p>The stored copy of the calendar and the meal plan is replaced on every successful synchronisation. Backup copies on the household's own hardware can contain earlier states until the household deletes them.</p>
+  <p>Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. FamilyPlanner can then no longer read or write Google data. The last stored copy and the backup copies are not deleted automatically; the household deletes them by hand. The events and the sheet in the Google account are not affected.</p>
   <h2>Compliance</h2>
   <p>FamilyPlanner's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
   <h2>Contact</h2>
