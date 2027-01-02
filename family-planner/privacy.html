@@ -11,18 +11,19 @@
 </head>
 <body>
   <h1>FamilyPlanner – Privacy policy</h1>
-  <p>Last updated: 2026-12-29</p>
+  <p>Last updated: 2027-01-02</p>
   <p>FamilyPlanner is a private, non-commercial application that one household operates for its own members.</p>
   <h2>Google data that is accessed</h2>
   <p>With the consent of the signed-in user:</p>
   <ul>
-    <li><strong>Google Calendar, read only</strong> (scope <code>calendar.events.readonly</code>): title, time, place, description, status and visibility of the events in the calendars that the household selects.</li>
+    <li><strong>Google Calendar, reading</strong> (scope <code>calendar.events.readonly</code>): title, time, place, description, status, visibility and guests of the events in the calendars that the household selects. Of the guests, only which adults of the household are invited with their work address is stored.</li>
+    <li><strong>Google Calendar, writing</strong> (scope <code>calendar.events</code>): adults of the household can enter, change and delete single appointments. FamilyPlanner writes only when a person enters something, and only into calendars that the household selects.</li>
     <li><strong>Google Sheets files</strong> (scope <code>drive.file</code>): the household's meal plan, settings and emergency telephone numbers. FamilyPlanner can open only files that it created or that the user chose for it.</li>
   </ul>
   <h2>Use</h2>
-  <p>The data is used only to show the household's appointments, meals and emergency numbers on its own devices and to control that display. Meals planned in FamilyPlanner and a list of recipe titles are written to the meal plan file. Nothing else is changed in the Google account.</p>
+  <p>The data is used only to show the household's appointments, meals and emergency numbers on its own devices and to control that display. Meals planned in FamilyPlanner and a list of recipe titles are written to the meal plan file. Appointments are entered, changed and deleted in the calendars as the adults of the household enter it. Nothing else is changed in the Google account.</p>
   <h2>Storage, protection and sharing</h2>
-  <p>Copies are stored only on hardware in the household, on servers within the European Union or, encrypted, in the household's own cloud storage. They are transferred over encrypted connections and can be read only by the household. They are not sold, not shared with third parties, not used for advertising and not used to train machine learning models.</p>
+  <p>Copies are stored only on hardware in the household, on servers within the European Union or, encrypted, in the household's own cloud storage. They are transferred over encrypted connections and can be read only by the household. When an adult invites a work calendar to an appointment, Google sends its title, time, place and description to the work address that the household has stored, also when the appointment is changed or deleted. Otherwise the data is not shared with third parties. It is not sold, not used for advertising and not used to train machine learning models.</p>
   <h2>Retention and deletion</h2>
   <p>Each synchronisation replaces the stored copy; backups can hold earlier states. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. The household then deletes the stored copy and the backups by hand.</p>
   <h2>Compliance</h2>
